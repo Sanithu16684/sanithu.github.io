@@ -3,650 +3,1059 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanithu | Software Engineer & IT Specialist</title>
+    <title>Sanithu Ruwanpathirana | Software Engineer &amp; Full-Stack Developer</title>
+    <meta name="description" content="Sanithu Ruwanpathirana — Software Engineer, Full-Stack Developer, and Problem Solver specializing in ASP.NET Core, C#, React, Node.js, SQL Server, and IT infrastructure.">
+    <meta name="author" content="Sanithu Ruwanpathirana">
+    <meta name="theme-color" content="#080D12">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sanithu Ruwanpathirana | Software Engineer">
+    <meta property="og:description" content="Engineering ideas into real-world software. Enterprise applications, backend systems, full-stack development, and infrastructure engineering.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts: Space Grotesk (Display), Inter (UI), JetBrains Mono (Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Scroll Progress Bar -->
-    <div class="scroll-progress-container">
+    <!-- Dynamic Ambient Canvas, Atmospheric Orbs & Subtle Grid -->
+    <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+    <div class="ambient-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-track" aria-hidden="true">
         <div class="scroll-progress-bar" id="scroll-progress"></div>
     </div>
 
-    <!-- Custom Cursor -->
-    <div class="custom-cursor"></div>
-    <div class="custom-cursor-trail"></div>
-    <canvas id="cursor-canvas"></canvas>
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container nav-inner">
+            <a href="#home" class="nav-logo" aria-label="Sanithu Ruwanpathirana home">
+                <span class="logo-prompt">&gt;_</span>
+                <span>sanithu<span class="logo-dot">.dev</span></span>
+            </a>
 
-    <div id="loader">
-        <div class="spinner"></div>
-        <p style="margin-top: 15px; color: #00ff88; letter-spacing: 2px;">Loading ...</p>
+            <button
+                type="button"
+                class="menu-toggle"
+                id="mobile-menu"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+            >
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav aria-label="Primary navigation">
+                <ul class="nav-menu" id="primary-nav">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#engineering" class="nav-link">Engineering</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ================================================================
+             HERO SECTION — DEVELOPER IDENTITY
+             ================================================================ -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="hero-status">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Software Engineer · Open to Opportunities</span>
+                    </div>
+
+                    <p class="hero-intro">Hi, I'm Sanithu.</p>
+                    <h1 class="hero-headline">
+                        Engineering Ideas Into <span class="accent-text">Real-World Software.</span>
+                    </h1>
+
+                    <p class="hero-role">
+                        <span>Software Engineer</span>
+                        <span class="sep" aria-hidden="true">|</span>
+                        <span>Full-Stack Developer</span>
+                        <span class="sep" aria-hidden="true">|</span>
+                        <span>Problem Solver</span>
+                    </p>
+
+                    <p class="hero-description">
+                        I build scalable software solutions, engineer backend systems, and transform complex business requirements into practical digital experiences.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary magnetic">
+                            <i class="fas fa-folder-open" aria-hidden="true"></i>
+                            <span>Explore Projects</span>
+                        </a>
+                        <a href="S.Ruwanpathirana's Professional Resume.pdf" download class="btn btn-secondary magnetic">
+                            <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-social-row">
+                        <a href="https://github.com/Sanithu16684" target="_blank" rel="noopener noreferrer" class="hero-social-link">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <span>github.com/Sanithu16684</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sanithu-ruwanpathirana-82840131a" target="_blank" rel="noopener noreferrer" class="hero-social-link">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Developer Terminal -->
+                <div class="terminal-stage">
+                    <div class="terminal-window tilt-card" aria-label="Developer profile terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="terminal-title">sanithu@dev: ~/profile</span>
+                        <button type="button" class="terminal-replay-btn" id="terminal-replay" title="Replay terminal output">
+                            <i class="fas fa-rotate-right" aria-hidden="true"></i>
+                            <span>replay</span>
+                        </button>
+                    </div>
+
+                    <div class="terminal-body" id="terminal-output" aria-live="polite">
+                        <!-- Populated dynamically with animated typing; static fallback for no-JS -->
+                        <noscript>
+                            <div class="term-cmd-row"><span class="term-prompt">$</span><span class="term-cmd">whoami</span></div>
+                            <div class="term-output">Sanithu Ruwanpathirana</div>
+                            <div class="term-cmd-row"><span class="term-prompt">$</span><span class="term-cmd">role</span></div>
+                            <div class="term-output">Software Engineer</div>
+                            <div class="term-cmd-row"><span class="term-prompt">$</span><span class="term-cmd">focus</span></div>
+                            <ul class="term-output-list">
+                                <li>Full-Stack Development</li>
+                                <li>Enterprise Applications</li>
+                                <li>Backend Engineering</li>
+                                <li>System Architecture</li>
+                                <li>Cloud &amp; DevOps</li>
+                            </ul>
+                            <div class="term-cmd-row"><span class="term-prompt">$</span><span class="term-cmd">status</span></div>
+                            <div class="term-status-text">Building. Debugging. Improving.</div>
+                        </noscript>
+                    </div>
+
+                    <div class="terminal-footer">
+                        <span>inspect:</span>
+                        <div class="terminal-tabs" role="group" aria-label="Quick terminal commands">
+                            <button type="button" class="term-quick-cmd active" data-term-cmd="profile">profile</button>
+                            <button type="button" class="term-quick-cmd" data-term-cmd="stack">stack</button>
+                            <button type="button" class="term-quick-cmd" data-term-cmd="contact">contact</button>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+                <span class="scroll-cue-mouse"><span class="scroll-cue-wheel"></span></span>
+                <span class="scroll-cue-label">scroll</span>
+            </a>
+        </section>
+
+        <!-- ================================================================
+             ABOUT ME — ENGINEERING MINDSET
+             ================================================================ -->
+        <section id="about" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">01 / ABOUT</span>
+                    <h2 class="section-title">Engineering Mindset</h2>
+                    <p class="section-lead">
+                        Understanding systems from application architecture down to hardware and network infrastructure.
+                    </p>
+                </div>
+
+                <div class="about-grid reveal">
+                    <aside class="about-profile-card">
+                        <div class="profile-photo-frame">
+                            <img src="my_profile.jpeg" alt="Sanithu Ruwanpathirana — Software Engineer" class="profile-photo" loading="eager">
+                        </div>
+                        <div class="profile-meta-list">
+                            <div class="profile-meta-item">
+                                <span class="profile-meta-label">name</span>
+                                <span class="profile-meta-value">Sanithu Ruwanpathirana</span>
+                            </div>
+                            <div class="profile-meta-item">
+                                <span class="profile-meta-label">location</span>
+                                <span class="profile-meta-value">Piliyandala, Sri Lanka</span>
+                            </div>
+                            <div class="profile-meta-item">
+                                <span class="profile-meta-label">recent</span>
+                                <span class="profile-meta-value">CIC Holdings PLC (Intern)</span>
+                            </div>
+                            <div class="profile-meta-item">
+                                <span class="profile-meta-label">focus</span>
+                                <span class="profile-meta-value">Full-Stack &amp; Backend</span>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="about-body">
+                        <h3>Bridging <span>Enterprise Software Engineering</span> and <span>IT Infrastructure</span>.</h3>
+                        <p>
+                            I am Sanithu Ruwanpathirana, a software engineer focused on building practical enterprise applications, backend services, and full-stack web solutions, alongside hands-on experience in data analysis and AI-driven automation. My work is grounded in real-world engineering—solving business workflows, designing structured databases, and delivering maintainable software.
+                        </p>
+                        <p>
+                            In addition to software development, my background as an IT technician covers hardware diagnostics, network configuration, OS deployment, and system maintenance. Working across both code and infrastructure gives me a complete view of how applications behave in production environments and helps me optimize systems from the ground up.
+                        </p>
+
+                        <div class="about-capabilities">
+                            <div class="capability-item">
+                                <i class="fas fa-cubes" aria-hidden="true"></i>
+                                <span>Enterprise Application Development</span>
+                            </div>
+                            <div class="capability-item">
+                                <i class="fas fa-database" aria-hidden="true"></i>
+                                <span>Backend &amp; Database Engineering</span>
+                            </div>
+                            <div class="capability-item">
+                                <i class="fas fa-layer-group" aria-hidden="true"></i>
+                                <span>Full-Stack Web &amp; Mobile Systems</span>
+                            </div>
+                            <div class="capability-item">
+                                <i class="fas fa-network-wired" aria-hidden="true"></i>
+                                <span>IT Infrastructure &amp; Troubleshooting</span>
+                            </div>
+                            <div class="capability-item">
+                                <i class="fas fa-gauge-high" aria-hidden="true"></i>
+                                <span>System Optimization &amp; Migrations</span>
+                            </div>
+                            <div class="capability-item">
+                                <i class="fas fa-bug-slash" aria-hidden="true"></i>
+                                <span>Root-Cause Technical Problem Solving</span>
+                            </div>
+                        </div>
+
+                        <div class="about-metrics">
+                            <div class="metric-card">
+                                <div class="metric-value">1+</div>
+                                <div class="metric-label">Years of Experience</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">15+</div>
+                                <div class="metric-label">Projects Completed</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">95%</div>
+                                <div class="metric-label">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- How I Think as an Engineer -->
+                <div class="principles-block reveal">
+                    <div class="subsection-header">
+                        <h3 class="subsection-title">How I Think as an Engineer</h3>
+                        <span class="subsection-tag">5 core engineering principles</span>
+                    </div>
+
+                    <div class="principles-grid">
+                        <article class="principle-card">
+                            <span class="principle-num">01</span>
+                            <h4>Understand Before Building</h4>
+                            <p>Analyze requirements and understand the actual problem before implementing a solution.</p>
+                        </article>
+                        <article class="principle-card">
+                            <span class="principle-num">02</span>
+                            <h4>Design for Maintainability</h4>
+                            <p>Write structured, reusable and understandable code.</p>
+                        </article>
+                        <article class="principle-card">
+                            <span class="principle-num">03</span>
+                            <h4>Think Beyond the Interface</h4>
+                            <p>Understand backend services, APIs, databases, infrastructure and system dependencies.</p>
+                        </article>
+                        <article class="principle-card">
+                            <span class="principle-num">04</span>
+                            <h4>Debug With Logic</h4>
+                            <p>Investigate root causes rather than applying temporary fixes.</p>
+                        </article>
+                        <article class="principle-card">
+                            <span class="principle-num">05</span>
+                            <h4>Continuous Improvement</h4>
+                            <p>Learn new technologies, improve existing systems and adapt to modern engineering practices.</p>
+                        </article>
+                    </div>
+
+                    <!-- Preserved Leadership & Soft Skills -->
+                    <div class="soft-skills-row">
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon"><i class="fas fa-users" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Team Leadership</h4>
+                                <p>Guided tight-knit teams during hackathons and university projects to deliver award-winning solutions on strict deadlines.</p>
+                            </div>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Problem Solving</h4>
+                                <p>Adapted quickly to unexpected technical challenges, acting as the core troubleshooter for both software bugs and hardware faults.</p>
+                            </div>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon"><i class="fas fa-comments" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Effective Communication</h4>
+                                <p>Bridged the gap between technical details and non-technical stakeholders, ensuring project requirements were clearly interpreted.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             EXPERIENCE — PROFESSIONAL ENGINEERING TIMELINE
+             ================================================================ -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">02 / EXPERIENCE</span>
+                    <h2 class="section-title">Professional Engineering Timeline</h2>
+                    <p class="section-lead">
+                        Hands-on experience across enterprise software development, database migration, IT infrastructure, and independent full-stack delivery.
+                    </p>
+                </div>
+
+                <div class="timeline-list">
+                    <!-- Role 1: CIC Holdings PLC -->
+                    <article class="exp-card reveal">
+                        <span class="exp-node" aria-hidden="true"></span>
+                        <div class="exp-top">
+                            <div>
+                                <h3 class="exp-role">Software Engineer Intern</h3>
+                                <div class="exp-company">
+                                    <i class="fas fa-building" aria-hidden="true"></i>
+                                    <span>CIC Holdings PLC</span>
+                                </div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="tag tag-cyan">Enterprise Engineering</span>
+                                <span class="exp-date">May 2026 – Nov 7, 2026</span>
+                            </div>
+                        </div>
+                        <p class="exp-summary">
+                            Contributed to core internal business system development and optimization, enterprise database management, and backend integration.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Contributed to internal system optimization projects, focusing on database management and backend integration using <strong>ASP.NET Core</strong>, <strong>C#</strong>, and <strong>Entity Framework</strong>.</li>
+                            <li>Supported the software development lifecycle by actively participating in agile code reviews, sprint planning, and documenting technical requirements.</li>
+                            <li>Streamlined complex data migration processes using customized SQL scripts on <strong>SQL Server</strong>, reducing manual processing time for legacy systems by <strong>20%</strong>.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag tag-accent">ASP.NET Core</span>
+                            <span class="tag">C#</span>
+                            <span class="tag">Entity Framework</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">Database Migration</span>
+                            <span class="tag">Agile &amp; SDLC</span>
+                            <span class="tag">Code Reviews</span>
+                        </div>
+                    </article>
+
+                    <!-- Role 2: Computer Technician -->
+                    <article class="exp-card reveal">
+                        <span class="exp-node" aria-hidden="true"></span>
+                        <div class="exp-top">
+                            <div>
+                                <h3 class="exp-role">Computer Technician</h3>
+                                <div class="exp-company">
+                                    <i class="fas fa-server" aria-hidden="true"></i>
+                                    <span>IT &amp; Infrastructure Services (Western Province)</span>
+                                </div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="tag tag-cyan">IT Infrastructure</span>
+                                <span class="exp-date">January 2024 – January 2026</span>
+                            </div>
+                        </div>
+                        <p class="exp-summary">
+                            Delivered hands-on IT infrastructure support, hardware diagnostics, network configuration, and system deployment across the Western Province.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Diagnosed and resolved complex hardware and software faults, executed operating system deployments, and maintained workstations.</li>
+                            <li>Installed and configured enterprise routers, network switches, and local area networks (LANs) to ensure stable connectivity and improved uptime.</li>
+                            <li>Maintained asset inventory, carried out preventative maintenance schedules, and managed secure backup and recovery workflows to minimize downtime.</li>
+                            <li>Supported development and deployment environments by assisting with secure environment configuration, security baselines, and routine infrastructure maintenance.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag tag-accent">Hardware Diagnostics</span>
+                            <span class="tag">Network Configuration</span>
+                            <span class="tag">Routers &amp; Switches</span>
+                            <span class="tag">OS Deployment</span>
+                            <span class="tag">Backup &amp; Recovery</span>
+                            <span class="tag">System Maintenance</span>
+                        </div>
+                    </article>
+
+                    <!-- Role 3: Freelance Software Engineer -->
+                    <article class="exp-card is-current reveal">
+                        <span class="exp-node" aria-hidden="true"></span>
+                        <div class="exp-top">
+                            <div>
+                                <h3 class="exp-role">Freelance Software Engineer</h3>
+                                <div class="exp-company">
+                                    <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                                    <span>Independent Solutions</span>
+                                </div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="tag tag-cyan">Full-Stack &amp; Mobile</span>
+                                <span class="exp-date">2024 – Present</span>
+                            </div>
+                        </div>
+                        <p class="exp-summary">
+                            Engineering custom web platforms, cross-platform mobile applications, and AI automation workflows tailored to client requirements.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Built responsive web applications using <strong>React</strong>, <strong>Node.js</strong>, and structured <strong>REST API</strong> architectures.</li>
+                            <li>Developed cross-platform mobile applications with <strong>Flutter</strong> and <strong>Dart</strong>, delivering clean UI and reliable native performance.</li>
+                            <li>Designed AI-driven automation scripts and custom software solutions that streamline business operations and improve workflow efficiency.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag tag-accent">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">AI Automation</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             PROJECTS — ENGINEERING CASE STUDIES
+             ================================================================ -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">03 / PROJECTS</span>
+                    <h2 class="section-title">Engineering Case Studies</h2>
+                    <p class="section-lead">
+                        Enterprise systems, full-stack web applications, logistics tools, and award-winning hackathon builds. Select any project to inspect its problem, solution, and engineering contributions.
+                    </p>
+                </div>
+
+                <div class="projects-filter reveal" role="tablist" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (7)</button>
+                    <button type="button" class="filter-btn" data-filter="enterprise" role="tab" aria-selected="false">Enterprise</button>
+                    <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+                    <button type="button" class="filter-btn" data-filter="hackathon" role="tab" aria-selected="false">Hackathon Awards</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Rendered dynamically from structured project data in script.js for single source of truth -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             ENGINEERING LAB — SIGNATURE SECTION
+             ================================================================ -->
+        <section id="engineering" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">04 / ENGINEERING LAB</span>
+                    <h2 class="section-title">Inside My Engineering Lab</h2>
+                    <p class="section-lead">
+                        How I structure application layers, move from requirements to optimization, and the systems domains I actively explore.
+                    </p>
+                </div>
+
+                <div class="lab-grid">
+                    <!-- A. System Architecture -->
+                    <div class="lab-panel reveal">
+                        <div class="lab-panel-header">
+                            <h3 class="lab-panel-title">
+                                <i class="fas fa-diagram-project" aria-hidden="true"></i>
+                                <span>System Architecture Model</span>
+                            </h3>
+                            <span class="lab-panel-badge">illustrative_blueprint</span>
+                        </div>
+
+                        <div class="arch-diagram" role="img" aria-label="Illustrative four-layer software architecture: Frontend to API Layer to Backend Services to Database">
+                            <div class="arch-layer">
+                                <div class="arch-layer-main">
+                                    <div class="arch-icon"><i class="fas fa-desktop" aria-hidden="true"></i></div>
+                                    <div>
+                                        <div class="arch-layer-name">Frontend</div>
+                                        <div class="arch-layer-desc">Client UI, state management, responsive views</div>
+                                    </div>
+                                </div>
+                                <span class="arch-layer-tag">React / Web</span>
+                            </div>
+
+                            <div class="arch-connector" aria-hidden="true"></div>
+
+                            <div class="arch-layer">
+                                <div class="arch-layer-main">
+                                    <div class="arch-icon"><i class="fas fa-plug" aria-hidden="true"></i></div>
+                                    <div>
+                                        <div class="arch-layer-name">API Layer</div>
+                                        <div class="arch-layer-desc">REST endpoints, validation, auth &amp; RBAC</div>
+                                    </div>
+                                </div>
+                                <span class="arch-layer-tag">HTTP / JSON</span>
+                            </div>
+
+                            <div class="arch-connector" aria-hidden="true"></div>
+
+                            <div class="arch-layer">
+                                <div class="arch-layer-main">
+                                    <div class="arch-icon"><i class="fas fa-gears" aria-hidden="true"></i></div>
+                                    <div>
+                                        <div class="arch-layer-name">Backend Services</div>
+                                        <div class="arch-layer-desc">Business logic, ORM, workflows, integrations</div>
+                                    </div>
+                                </div>
+                                <span class="arch-layer-tag">ASP.NET / Node</span>
+                            </div>
+
+                            <div class="arch-connector" aria-hidden="true"></div>
+
+                            <div class="arch-layer">
+                                <div class="arch-layer-main">
+                                    <div class="arch-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                                    <div>
+                                        <div class="arch-layer-name">Database</div>
+                                        <div class="arch-layer-desc">Relational schemas, migrations, indexing</div>
+                                    </div>
+                                </div>
+                                <span class="arch-layer-tag">SQL / NoSQL</span>
+                            </div>
+                        </div>
+
+                        <p class="lab-note">// Reference model used for conceptualizing separation of concerns.</p>
+                    </div>
+
+                    <!-- B. Development Workflow -->
+                    <div class="lab-panel reveal">
+                        <div class="lab-panel-header">
+                            <h3 class="lab-panel-title">
+                                <i class="fas fa-code-branch" aria-hidden="true"></i>
+                                <span>Development Workflow</span>
+                            </h3>
+                            <span class="lab-panel-badge">lifecycle_pipeline</span>
+                        </div>
+
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <div class="workflow-step-head">
+                                    <span class="workflow-idx">01</span>
+                                    <span class="workflow-arrow" aria-hidden="true">→</span>
+                                </div>
+                                <h4>Requirements</h4>
+                                <p>Clarify business rules, constraints, user roles, and edge cases before coding.</p>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-step-head">
+                                    <span class="workflow-idx">02</span>
+                                    <span class="workflow-arrow" aria-hidden="true">→</span>
+                                </div>
+                                <h4>Architecture</h4>
+                                <p>Model database schemas, API contracts, and modular component boundaries.</p>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-step-head">
+                                    <span class="workflow-idx">03</span>
+                                    <span class="workflow-arrow" aria-hidden="true">→</span>
+                                </div>
+                                <h4>Development</h4>
+                                <p>Implement clean, maintainable code with structured version control and reviews.</p>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-step-head">
+                                    <span class="workflow-idx">04</span>
+                                    <span class="workflow-arrow" aria-hidden="true">→</span>
+                                </div>
+                                <h4>Testing</h4>
+                                <p>Validate core workflows, edge cases, access controls, and data integrity.</p>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-step-head">
+                                    <span class="workflow-idx">05</span>
+                                    <span class="workflow-arrow" aria-hidden="true">→</span>
+                                </div>
+                                <h4>Deployment</h4>
+                                <p>Prepare secure runtime environments, migrations, and reliable releases.</p>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-step-head">
+                                    <span class="workflow-idx">06</span>
+                                    <span class="workflow-arrow" aria-hidden="true">↻</span>
+                                </div>
+                                <h4>Optimization</h4>
+                                <p>Refine SQL queries, remove bottlenecks, and continuously improve usability.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- C. Engineering Interests -->
+                <div class="lab-panel reveal">
+                    <div class="lab-panel-header">
+                        <h3 class="lab-panel-title">
+                            <i class="fas fa-compass" aria-hidden="true"></i>
+                            <span>Engineering Interests</span>
+                        </h3>
+                        <span class="lab-panel-badge">focus_areas</span>
+                    </div>
+                    <div class="interests-grid">
+                        <span class="interest-chip"><i class="fas fa-sitemap" aria-hidden="true"></i>Backend Architecture</span>
+                        <span class="interest-chip"><i class="fas fa-exchange-alt" aria-hidden="true"></i>API Development</span>
+                        <span class="interest-chip"><i class="fas fa-database" aria-hidden="true"></i>Database Design</span>
+                        <span class="interest-chip"><i class="fas fa-bolt" aria-hidden="true"></i>Software Optimization</span>
+                        <span class="interest-chip"><i class="fas fa-cloud" aria-hidden="true"></i>Cloud Infrastructure</span>
+                        <span class="interest-chip"><i class="fas fa-infinity" aria-hidden="true"></i>DevOps Automation</span>
+                        <span class="interest-chip"><i class="fas fa-microchip" aria-hidden="true"></i>IoT and Embedded Systems</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             TECHNICAL ARSENAL
+             ================================================================ -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">05 / TECHNICAL ARSENAL</span>
+                    <h2 class="section-title">Technologies &amp; Stack</h2>
+                    <p class="section-lead">
+                        Languages, frameworks, databases, infrastructure practices, and tools used across enterprise work, freelance projects, and academic engineering.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <article class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-card-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="fab fa-js" aria-hidden="true"></i>JavaScript</span>
+                            <span class="skill-badge"><i class="fas fa-code" aria-hidden="true"></i>TypeScript</span>
+                            <span class="skill-badge"><i class="fas fa-hashtag" aria-hidden="true"></i>C#</span>
+                            <span class="skill-badge"><i class="fab fa-java" aria-hidden="true"></i>Java</span>
+                            <span class="skill-badge"><i class="fab fa-php" aria-hidden="true"></i>PHP</span>
+                            <span class="skill-badge"><i class="fab fa-python" aria-hidden="true"></i>Python</span>
+                            <span class="skill-badge"><i class="fas fa-terminal" aria-hidden="true"></i>C</span>
+                            <span class="skill-badge"><i class="fas fa-mobile-screen" aria-hidden="true"></i>Dart</span>
+                        </div>
+                    </article>
+
+                    <!-- Frontend -->
+                    <article class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-card-icon"><i class="fas fa-window-maximize" aria-hidden="true"></i></div>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="fab fa-react" aria-hidden="true"></i>React</span>
+                            <span class="skill-badge"><i class="fab fa-html5" aria-hidden="true"></i>HTML5</span>
+                            <span class="skill-badge"><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3</span>
+                            <span class="skill-badge"><i class="fab fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
+                            <span class="skill-badge"><i class="fas fa-wind" aria-hidden="true"></i>Tailwind CSS</span>
+                            <span class="skill-badge"><i class="fas fa-mobile" aria-hidden="true"></i>Flutter</span>
+                        </div>
+                    </article>
+
+                    <!-- Backend -->
+                    <article class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-card-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="fas fa-cube" aria-hidden="true"></i>ASP.NET Core</span>
+                            <span class="skill-badge"><i class="fas fa-window-restore" aria-hidden="true"></i>ASP.NET Web Forms</span>
+                            <span class="skill-badge"><i class="fab fa-node-js" aria-hidden="true"></i>Node.js</span>
+                            <span class="skill-badge"><i class="fas fa-route" aria-hidden="true"></i>Express</span>
+                            <span class="skill-badge"><i class="fas fa-layer-group" aria-hidden="true"></i>Hibernate</span>
+                            <span class="skill-badge"><i class="fas fa-table" aria-hidden="true"></i>Entity Framework</span>
+                        </div>
+                    </article>
+
+                    <!-- Databases -->
+                    <article class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-card-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="fas fa-database" aria-hidden="true"></i>SQL Server</span>
+                            <span class="skill-badge"><i class="fas fa-database" aria-hidden="true"></i>MySQL</span>
+                            <span class="skill-badge"><i class="fas fa-leaf" aria-hidden="true"></i>MongoDB</span>
+                            <span class="skill-badge"><i class="fas fa-fire" aria-hidden="true"></i>Firebase</span>
+                            <span class="skill-badge"><i class="fas fa-right-left" aria-hidden="true"></i>Data Migration</span>
+                        </div>
+                    </article>
+
+                    <!-- Infrastructure & Cloud -->
+                    <article class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-card-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></div>
+                            <h3>Infrastructure &amp; Cloud</h3>
+                        </div>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="fab fa-aws" aria-hidden="true"></i>AWS</span>
+                            <span class="skill-badge"><i class="fab fa-google" aria-hidden="true"></i>Google Cloud Console</span>
+                            <span class="skill-badge"><i class="fas fa-ethernet" aria-hidden="true"></i>Networking</span>
+                            <span class="skill-badge"><i class="fas fa-microchip" aria-hidden="true"></i>Hardware Diagnostics</span>
+                            <span class="skill-badge"><i class="fas fa-shield-halved" aria-hidden="true"></i>Backup &amp; Recovery</span>
+                            <span class="skill-badge"><i class="fas fa-compact-disc" aria-hidden="true"></i>OS Deployment</span>
+                        </div>
+                    </article>
+
+                    <!-- Tools -->
+                    <article class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-card-icon"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
+                            <h3>Tools</h3>
+                        </div>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="fab fa-git-alt" aria-hidden="true"></i>Git</span>
+                            <span class="skill-badge"><i class="fab fa-github" aria-hidden="true"></i>GitHub</span>
+                            <span class="skill-badge"><i class="fas fa-code" aria-hidden="true"></i>Visual Studio</span>
+                            <span class="skill-badge"><i class="fas fa-terminal" aria-hidden="true"></i>VS Code</span>
+                            <span class="skill-badge"><i class="fas fa-laptop-code" aria-hidden="true"></i>IntelliJ</span>
+                            <span class="skill-badge"><i class="fas fa-list-check" aria-hidden="true"></i>ClickUp</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             ACHIEVEMENTS & COMPETITION GALLERY
+             ================================================================ -->
+        <section id="achievements" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">06 / ACHIEVEMENTS</span>
+                    <h2 class="section-title">Awards &amp; Competition Highlights</h2>
+                    <p class="section-lead">
+                        Competitive hackathon wins and real-world industry visits that shaped my engineering teamwork and rapid prototyping skills.
+                    </p>
+                </div>
+
+                <div class="awards-grid">
+                    <article class="award-card reveal">
+                        <div class="award-top">
+                            <span class="award-rank"><i class="fas fa-trophy" aria-hidden="true"></i>1st Place Winner</span>
+                            <span class="award-year">2023</span>
+                        </div>
+                        <h3>Sona PHP Web Hackathon</h3>
+                        <span class="award-org">Java Institute for Advanced Technology — Project: LocalLink</span>
+                        <p>
+                            Won 1st Place for engineering LocalLink, a distance-based service management platform connecting customers with nearby service providers through automated dispatching, distance calculation, and PHP/MySQL backend logic.
+                        </p>
+                    </article>
+
+                    <article class="award-card reveal">
+                        <div class="award-top">
+                            <span class="award-rank"><i class="fas fa-medal" aria-hidden="true"></i>2nd Place Winner</span>
+                            <span class="award-year">2025</span>
+                        </div>
+                        <h3>IoT Hackathon</h3>
+                        <span class="award-org">Java Institute for Advanced Technology — Project: Spider Wick</span>
+                        <p>
+                            Secured 2nd Place for engineering Spider Wick, a biomimetic multi-legged spider robot integrating embedded microcontrollers, sensor networking, wireless telemetry, and real-time robotics coordination.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Preserved Competition & Industrial Visit Gallery -->
+                <div class="reveal">
+                    <div class="subsection-header">
+                        <h3 class="subsection-title">Competition &amp; Industry Gallery</h3>
+                        <span class="subsection-tag">events &amp; industrial visits</span>
+                    </div>
+
+                    <div class="gallery-grid">
+                        <figure class="gallery-card">
+                            <div class="gallery-thumb">
+                                <img src="https://javainstitute.edu.lk/img/hackathon/bottom_banner_competition.webp" alt="Sona PHP Web Hackathon Competition" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <strong>Sona Hackathon</strong>
+                                <span>Java Institute Competition</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-card">
+                            <div class="gallery-thumb">
+                                <img src="./img/IMG-20231207-WA0011.jpg" alt="Industrial Visit at Royal Ceramic (Pvt) Ltd" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <strong>Industrial Visit</strong>
+                                <span>Royal Ceramic (Pvt) Ltd</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-card">
+                            <div class="gallery-thumb">
+                                <img src="./img/IMG-20231209-WA0069.jpg" alt="Industrial Visit at Araliya Resort Sewanagala" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <strong>Industrial Visit</strong>
+                                <span>Araliya Resort Sewanagala</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             EDUCATION
+             ================================================================ -->
+        <section id="education" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">07 / EDUCATION</span>
+                    <h2 class="section-title">Academic Foundation</h2>
+                    <p class="section-lead">
+                        Formal undergraduate studies in Software Engineering and Information Technology alongside a Technology Stream foundation.
+                    </p>
+                </div>
+
+                <div class="edu-grid">
+                    <article class="edu-card reveal">
+                        <span class="edu-date">Expected Graduation 2027</span>
+                        <h3>BSc (Hons) in Software Engineering</h3>
+                        <div class="edu-institution">Birmingham City University (affiliated with Java Institute for Advanced Technology)</div>
+                        <p>
+                            Focused on advanced software engineering, full-stack enterprise development, software design patterns, and system architecture aligned with industry practices.
+                        </p>
+                    </article>
+
+                    <article class="edu-card reveal">
+                        <span class="edu-date">Expected Graduation 2028</span>
+                        <h3>Bachelor of Information Technology (BIT)</h3>
+                        <div class="edu-institution">University of Moratuwa</div>
+                        <p>
+                            Comprehensive computing curriculum covering computer science fundamentals, database systems, networking infrastructure, algorithms, and applied software technologies.
+                        </p>
+                    </article>
+
+                    <article class="edu-card reveal">
+                        <span class="edu-date">2023 – 2024</span>
+                        <h3>GCE Advanced Level</h3>
+                        <div class="edu-institution">Central College Piliyandala</div>
+                        <p>
+                            <strong>Technology Stream</strong> — Completed with results: 1C, 3S. Built a strong analytical foundation in engineering technology and computing science.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             GITHUB / DEVELOPER ACTIVITY
+             ================================================================ -->
+        <section id="github" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">08 / OPEN SOURCE &amp; CODE</span>
+                    <h2 class="section-title">GitHub Activity</h2>
+                    <p class="section-lead">
+                        Public repositories and profile activity fetched live from GitHub.
+                    </p>
+                </div>
+
+                <div class="github-shell reveal" id="github-section">
+                    <div class="github-top">
+                        <div class="github-identity">
+                            <div class="github-icon-box" aria-hidden="true">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div>
+                                <h3>@Sanithu16684</h3>
+                                <p id="gh-bio">Software Engineer — public repositories and experiments</p>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Sanithu16684" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            View GitHub Profile
+                        </a>
+                    </div>
+
+                    <div class="github-stats-row" id="gh-stats" aria-live="polite"></div>
+                    <div id="gh-repos-container" aria-live="polite">
+                        <div class="gh-fallback-box">
+                            <span>Loading public repositories from GitHub…</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             CONTACT — DEVELOPER CONNECTION
+             ================================================================ -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">09 / CONTACT</span>
+                    <h2 class="section-title">Developer Connection</h2>
+                    <p class="section-lead">
+                        Open to software engineering opportunities, technical collaborations, and freelance development projects.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card reveal">
+                        <div class="contact-terminal-banner">
+                            <div class="cmd-line"><span>$</span> connect --with sanithu</div>
+                            <div class="cmd-msg">"Have an interesting project or engineering challenge? Let's build something meaningful."</div>
+                        </div>
+
+                        <div class="contact-list">
+                            <a href="mailto:sanithuruwanpathirana0@gmail.com" class="contact-row">
+                                <div class="contact-row-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                                <div>
+                                    <div class="contact-row-label">Email</div>
+                                    <div class="contact-row-value">sanithuruwanpathirana0@gmail.com</div>
+                                </div>
+                            </a>
+
+                            <a href="tel:+94743027842" class="contact-row">
+                                <div class="contact-row-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                                <div>
+                                    <div class="contact-row-label">Phone</div>
+                                    <div class="contact-row-value">+94 74 302 7842</div>
+                                </div>
+                            </a>
+
+                            <div class="contact-row">
+                                <div class="contact-row-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+                                <div>
+                                    <div class="contact-row-label">Location</div>
+                                    <div class="contact-row-value">Piliyandala, Sri Lanka</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://www.linkedin.com/in/sanithu-ruwanpathirana-82840131a" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <i class="fab fa-linkedin" aria-hidden="true"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/Sanithu16684" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://wa.me/94743027842" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card reveal">
+                        <form action="https://formsubmit.co/sanithuruwanpathirana0@gmail.com" method="POST">
+                            <input type="hidden" name="_subject" value="New Message from Portfolio!">
+                            <input type="hidden" name="_captcha" value="false">
+
+                            <div class="form-group">
+                                <label for="contact-name" class="form-label">name</label>
+                                <input type="text" id="contact-name" name="name" class="form-control" placeholder="Your name" required autocomplete="name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email" class="form-label">email</label>
+                                <input type="email" id="contact-email" name="email" class="form-control" placeholder="you@domain.com" required autocomplete="email">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message" class="form-label">message</label>
+                                <textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Tell me about your project, role, or engineering challenge..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary form-submit">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <strong>sanithu<span>.dev</span></strong> — Built with clean HTML, CSS &amp; JavaScript.
+            </div>
+            <div class="footer-links">
+                <a href="#home">Top</a>
+                <a href="S.Ruwanpathirana's Professional Resume.pdf" download>Resume</a>
+                <a href="https://github.com/Sanithu16684" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/sanithu-ruwanpathirana-82840131a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Case Study Modal -->
+    <div
+        class="modal-backdrop"
+        id="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-project-title"
+        aria-hidden="true"
+    >
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <div class="modal-kicker" id="modal-project-kicker"></div>
+                    <h3 class="modal-title" id="modal-project-title"></h3>
+                </div>
+                <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close case study">
+                    <i class="fas fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-project-body"></div>
+        </div>
     </div>
 
-    <canvas id="bg-canvas"></canvas>
-
-    <nav id="navbar">
-        <a href="#home" class="nav-logo">
-            <h1>Sanithu<span class="highlight">.</span></h1>
-        </a>
-        <div class="menu-toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-        <ul class="nav-menu">
-            <li><a href="#home" class="nav-link">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#education" class="nav-link">Education</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#leadership" class="nav-link">Leadership</a></li>
-            <li><a href="#gallery" class="nav-link">Gallery</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-    </nav>
-
-    <section id="home">
-        <div class="hero-container reveal-elem">
-            <!-- Animated Glowing Border Wrapper -->
-            <div class="glow-border"></div>
-            
-            <div class="hero-content">
-                <span class="eyebrow" style="transition-delay: 0.1s;">— Welcome to my universe</span>
-                <h1 class="main-title reveal-elem" style="transition-delay: 0.2s;">Hi, I'm <span class="highlight">Sanithu</span></h1>
-                
-                <div class="typing-wrapper reveal-elem" style="transition-delay: 0.4s;">
-                    <p class="typing-container"><span id="typed-text"></span><span class="cursor">&nbsp;</span></p>
-                </div>
-                
-                <p class="subtitle reveal-elem" style="transition-delay: 0.6s;">
-                    Building robust software solutions and managing solid IT infrastructure with a passion for emerging technologies.
-                </p>
-                
-                <div class="btn-group reveal-elem" style="transition-delay: 0.8s;">
-                    <a href="S.Ruwanpathirana's Professional Resume.pdf" download class="btn-primary">
-                        Download CV <i class="fas fa-file-download"></i>
-                    </a>
-                    <a href="#projects" class="btn-secondary">
-                        View Work <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="about">
-        <h2 class="section-title reveal-elem">About Me</h2>
-        <div class="about-content reveal-elem" style="transition-delay: 0.2s;">
-            <div class="about-image-wrapper">
-                <div class="glow-border-img"></div>
-                <img src="my_profile.jpeg" alt="Sanithu" class="profile-img">
-            </div>
-            
-            <div class="about-text">
-                <h3 class="about-subtitle">Bridging the gap between <span>Software Engineering</span> and <span>Hardware Infrastructure</span>.</h3>
-                
-                <p>Hello! I am Sanithu, a passionate technology enthusiast with a deep focus on Software Engineering, Data Analysis, and AI Automation. My strength lies in my practical, hands-on knowledge gained through building real-world projects.</p>
-                <p>Beyond software development, I am highly skilled on the hardware and infrastructure side. I have extensive experience as an IT technician, handling computer repairing, networking, and hardware troubleshooting. This dual knowledge of both code and hardware allows me to understand systems from the ground up and build highly efficient, optimized solutions.</p>
-                
-                <!-- Detailed Stats Block -->
-                <div class="stats-container">
-                    <div class="stat-box">
-                        <span class="stat-number">1+</span>
-                        <span class="stat-label">Years of<br>Experience</span>
-                    </div>
-                    <div class="stat-box">
-                        <span class="stat-number">15+</span>
-                        <span class="stat-label">Projects<br>Completed</span>
-                    </div>
-                    <div class="stat-box">
-                        <span class="stat-number">95%</span>
-                        <span class="stat-label">Client<br>Satisfaction</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="experience">
-        <h2 class="section-title reveal-elem">Work Experience</h2>
-        <p class="section-subtitle reveal-elem">Demonstrated history of enterprise software engineering, database optimization, and hands-on IT infrastructure solutions.</p>
-        
-        <div class="experience-timeline reveal-elem">
-            
-            <!-- Experience 1: CIC Holdings PLC -->
-            <div class="experience-card reveal-elem" style="transition-delay: 0.1s;">
-                <div class="experience-dot"></div>
-                <div class="experience-header">
-                    <div class="experience-title-group">
-                        <h3 class="experience-role">Software Engineer Intern</h3>
-                        <div class="experience-company">
-                            <i class="fas fa-building"></i>
-                            <span>CIC Holdings PLC</span>
-                        </div>
-                    </div>
-                    <div class="experience-meta">
-                        <span class="experience-badge">Enterprise Engineering</span>
-                        <span class="experience-date"><i class="far fa-calendar-alt"></i> May 2026 - Present</span>
-                    </div>
-                </div>
-                
-                <p class="experience-summary">
-                    Contributing to core internal system optimization initiatives, enterprise database management, and robust backend microservices integration.
-                </p>
-                
-                <ul class="experience-bullets">
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Contributed to internal system optimization project, focusing on database management and backend integration using <strong>ASP.NET Core</strong> and <strong>Entity Framework</strong>.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Supported the development lifecycle by actively participating in agile code reviews, sprint planning, and documenting comprehensive technical requirements.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Streamlined complex data migration processes using customized SQL scripts, reducing manual processing time for legacy systems by <strong>20%</strong>.</span>
-                    </li>
-                </ul>
-                
-                <div class="experience-tags">
-                    <span>ASP.NET Core</span>
-                    <span>C#</span>
-                    <span>Entity Framework</span>
-                    <span>SQL Server</span>
-                    <span>Database Migration</span>
-                    <span>Code Reviews</span>
-                    <span>SDLC</span>
-                </div>
-            </div>
-
-            <!-- Experience 2: Computer Technician -->
-            <div class="experience-card reveal-elem" style="transition-delay: 0.25s;">
-                <div class="experience-dot"></div>
-                <div class="experience-header">
-                    <div class="experience-title-group">
-                        <h3 class="experience-role">Computer Technician</h3>
-                        <div class="experience-company">
-                            <i class="fas fa-server"></i>
-                            <span>IT & Infrastructure Services (Western Province)</span>
-                        </div>
-                    </div>
-                    <div class="experience-meta">
-                        <span class="experience-badge">IT Infrastructure</span>
-                        <span class="experience-date"><i class="far fa-calendar-alt"></i> Jan 2024 - Jan 2026</span>
-                    </div>
-                </div>
-                
-                <p class="experience-summary">
-                    Delivered hands-on IT support, hardware maintenance, network configuration, and systems deployment across the Western Province.
-                </p>
-                
-                <ul class="experience-bullets">
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Provided hands-on IT support, hardware repair, and system configuration across Western Province; diagnosed and resolved complex hardware and software issues, performed OS installations, and maintained workstations.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Installed and maintained enterprise routers, network switches, and local networks (LANs) to ensure stable connectivity and improved system uptime.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Maintained asset inventory, performed preventative maintenance schedules, and managed secure backups to minimize system downtime.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Supported development and deployment environments by assisting with secure environment setup, security baselines, and routine maintenance.</span>
-                    </li>
-                </ul>
-                
-                <div class="experience-tags">
-                    <span>Hardware Diagnostics</span>
-                    <span>Network Configuration</span>
-                    <span>Routers & Switches</span>
-                    <span>Workstation Setup</span>
-                    <span>OS Deployment</span>
-                    <span>Data Backups</span>
-                    <span>Preventive Maintenance</span>
-                </div>
-            </div>
-
-            <!-- Experience 3: Freelance Software Engineer -->
-            <div class="experience-card reveal-elem" style="transition-delay: 0.4s;">
-                <div class="experience-dot"></div>
-                <div class="experience-header">
-                    <div class="experience-title-group">
-                        <h3 class="experience-role">Freelance Software Engineer</h3>
-                        <div class="experience-company">
-                            <i class="fas fa-laptop-code"></i>
-                            <span>Independent Solutions</span>
-                        </div>
-                    </div>
-                    <div class="experience-meta">
-                        <span class="experience-badge">Full-Stack & Mobile</span>
-                        <span class="experience-date"><i class="far fa-calendar-alt"></i> 2024 - Present</span>
-                    </div>
-                </div>
-                
-                <p class="experience-summary">
-                    Architecting and engineering tailored web platforms, cross-platform mobile applications, and AI automation tools for diverse business clients.
-                </p>
-                
-                <ul class="experience-bullets">
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Delivering modern, responsive web applications utilizing <strong>React</strong>, <strong>Node.js</strong>, and RESTful architectures.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Developing cross-platform mobile solutions using <strong>Flutter</strong> and <strong>Dart</strong>, delivering responsive UI/UX and native performance.</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-check-circle"></i>
-                        <span>Designing AI-driven automation workflows and intelligent scripts that streamline business operations and improve productivity.</span>
-                    </li>
-                </ul>
-                
-                <div class="experience-tags">
-                    <span>React</span>
-                    <span>Node.js</span>
-                    <span>Flutter</span>
-                    <span>Dart</span>
-                    <span>AI Automation</span>
-                    <span>REST APIs</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section id="projects">
-        <h2 class="section-title reveal-elem">Featured Projects & Innovations</h2>
-        <p class="section-subtitle reveal-elem">Enterprise systems, full-stack web applications, e-commerce platforms, and award-winning hackathon solutions.</p>
-        
-        <div class="next-level-grid">
-            
-            <!-- Project 1: Medical Rep Mobile Application CIC Holdings -->
-            <div class="activity-card reveal-elem">
-                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Medical Rep System" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">Enterprise ASP.NET</span>
-                    <div class="activity-company"><i class="fas fa-hospital"></i> CIC Holdings PLC</div>
-                    <h3>Medical Rep Management System</h3>
-                    <p class="activity-desc">Web-based management system developed in ASP.NET and C# to streamline medical representatives' field operations. Contributed to daily task creation, promotion event tracking with an interactive event calendar, doctor visit workflows, sample distribution, and daily activity reporting.</p>
-                    <div class="tech-tags">
-                        <span>ASP.NET</span><span>C#</span><span>SQL Server</span><span>Calendar API</span><span>Field Ops</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2: Regulatory System CIC Holdings -->
-            <div class="activity-card reveal-elem" style="transition-delay: 0.15s;">
-                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Regulatory System" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">Compliance & Security</span>
-                    <div class="activity-company"><i class="fas fa-shield-alt"></i> CIC Holdings PLC</div>
-                    <h3>Regulatory Management System</h3>
-                    <p class="activity-desc">A web-based regulatory management platform built with ASP.NET and C#. Engineered role-based access control (RBAC) dashboards for role-specific information access, real-time JavaScript toast notification alerts, user management functionality, and system usability enhancements.</p>
-                    <div class="tech-tags">
-                        <span>ASP.NET</span><span>C#</span><span>RBAC</span><span>Toast Alerts</span><span>SQL</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3: Smart-Retail-POS -->
-            <div class="activity-card reveal-elem" style="transition-delay: 0.3s;">
-                <img src="https://images.unsplash.com/photo-1556742049-0a67c5574f73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Retail POS Application" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">Full-Stack Application</span>
-                    <div class="activity-company"><i class="fas fa-cash-register"></i> Retail & Inventory</div>
-                    <h3>Smart-Retail-POS</h3>
-                    <p class="activity-desc">Modern web-based retail management solution engineered with React to optimize checkout workflows. Features an intuitive UI styled with Tailwind CSS for rapid transaction processing, communicating seamlessly with a Node.js/Express REST backend for live inventory updates, authentication, and sales reporting.</p>
-                    <div class="tech-tags">
-                        <span>React</span><span>Tailwind CSS</span><span>Node.js</span><span>Express</span><span>REST APIs</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4: Warehouse Distance Tracker -->
-            <div class="activity-card reveal-elem" style="transition-delay: 0.45s;">
-                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Warehouse Tracker" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">Logistics & Mapping</span>
-                    <div class="activity-company"><i class="fas fa-truck-loading"></i> Logistics Optimization</div>
-                    <h3>Warehouse Distance Tracker</h3>
-                    <p class="activity-desc">A logistics optimization system calculating precise distances between customer locations and Rocell warehouses. Integrates Google Maps API and Mapbox with React, Node.js, and MySQL to deliver real-time metrics assisting in accurate delivery routing and cost estimation.</p>
-                    <div class="tech-tags">
-                        <span>React</span><span>Node.js</span><span>MySQL</span><span>Google Maps API</span><span>Mapbox</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5: GameVault (E-Commerce Game Store) -->
-            <div class="activity-card reveal-elem" style="transition-delay: 0.6s;">
-                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="GameVault E-Commerce" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">E-Commerce Platform</span>
-                    <div class="activity-company"><i class="fas fa-gamepad"></i> Digital Distribution</div>
-                    <h3>GameVault (Online Game Store)</h3>
-                    <p class="activity-desc">Interactive digital game distribution platform built with Java and Hibernate. Complete end-to-end development, from drafting detailed software specifications to implementing robust backend architecture and integrating the PayHere payment gateway for secure transactions.</p>
-                    <div class="tech-tags">
-                        <span>Java</span><span>Hibernate</span><span>PayHere Gateway</span><span>MySQL</span><span>MVC</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6: LocalLink (Sona PHP Hackathon) -->
-            <div class="activity-card reveal-elem" style="transition-delay: 0.75s;">
-                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="PHP Hackathon" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">🏆 1st Place Winner</span>
-                    <div class="activity-company"><i class="fas fa-trophy"></i> Sona PHP Web Hackathon (2023)</div>
-                    <h3>LocalLink — Service Management</h3>
-                    <p class="activity-desc">First-place award-winning distance service management platform created at Java Institute Sona PHP Web Hackathon. Engineered to connect customers with proximate service providers, featuring automated dispatching, distance calculation, and robust backend handling.</p>
-                    <div class="tech-tags">
-                        <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Web Dev</span><span>1st Place</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 7: Spider Wick (IoT Hackathon) -->
-            <div class="activity-card reveal-elem" style="transition-delay: 0.9s;">
-                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IOT Hackathon" class="activity-img">
-                <div class="activity-overlay">
-                    <span class="activity-badge">🏆 2nd Place Winner</span>
-                    <div class="activity-company"><i class="fas fa-robot"></i> IoT Hackathon (2025)</div>
-                    <h3>Spider Wick — Spider Robot</h3>
-                    <p class="activity-desc">Second-place award-winning biomimetic spider robot engineered at Java Institute IoT Hackathon. Blends embedded microcontrollers, sensor networking, wireless telemetry, and real-time multi-legged robotics coordination.</p>
-                    <div class="tech-tags">
-                        <span>IoT</span><span>Robotics</span><span>Microcontrollers</span><span>Hardware</span><span>2nd Place</span>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section id="education">
-        <h2 class="section-title reveal-elem">Educational Journey</h2>
-        <p class="section-subtitle reveal-elem">Academic foundations in Software Engineering and Information Technology from premier institutions.</p>
-        
-        <div class="timeline reveal-elem">
-            <!-- Timeline Item 1 -->
-            <div class="timeline-item reveal-elem" style="transition-delay: 0.1s;">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>BSc (Hons) in Software Engineering</h3>
-                    <h4>Birmingham City University (affiliated with Java Institute for Advanced Technology)</h4>
-                    <p class="timeline-date">Expect Graduation 2027</p>
-                    <p>Majors: Software Engineering. Focused on advanced software engineering, full-stack enterprise development, software design patterns, and system architecture simulating real-world industry requirements.</p>
-                </div>
-            </div>
-            <!-- Timeline Item 2 -->
-            <div class="timeline-item reveal-elem" style="transition-delay: 0.25s;">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>Bachelor of Information Technology (BIT)</h3>
-                    <h4>University of Moratuwa</h4>
-                    <p class="timeline-date">Expect Graduation 2028</p>
-                    <p>Comprehensive computing curriculum covering theoretical computer science, database systems, networking infrastructure, algorithms, and applied software technologies.</p>
-                </div>
-            </div>
-            <!-- Timeline Item 3 -->
-            <div class="timeline-item reveal-elem" style="transition-delay: 0.4s;">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>GCE Advanced Level</h3>
-                    <h4>Central College Piliyandala</h4>
-                    <p class="timeline-date">2023 - 2024</p>
-                    <p><strong>Technology Stream</strong><br>Completed with results: 1C - 3S. Built a solid foundation in analytical problem-solving, engineering technology, and computing science.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="leadership">
-        <h2 class="section-title reveal-elem">Leadership & Soft Skills</h2>
-        <div class="leadership-grid">
-            <div class="leadership-card reveal-elem">
-                <div class="icon-wrapper"><i class="fas fa-users"></i></div>
-                <h3>Team Leadership</h3>
-                <p>Guided tight-knit teams during hackathons and university projects to deliver award-winning solutions on strict deadlines.</p>
-            </div>
-            <div class="leadership-card reveal-elem" style="transition-delay: 0.2s;">
-                <div class="icon-wrapper"><i class="fas fa-lightbulb"></i></div>
-                <h3>Problem Solving</h3>
-                <p>Adapted quickly to unexpected technical challenges, acting as the core troubleshooter for both software bugs and hardware faults.</p>
-            </div>
-            <div class="leadership-card reveal-elem" style="transition-delay: 0.4s;">
-                <div class="icon-wrapper"><i class="fas fa-comments"></i></div>
-                <h3>Effective Communication</h3>
-                <p>Bridged the gap between technical details and non-technical stakeholders, ensuring project requirements were clearly interpreted.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills">
-        <h2 class="section-title reveal-elem">Technical Expertise</h2>
-        <p class="section-subtitle reveal-elem">Comprehensive toolkit spanning full-stack frameworks, languages, database architectures, and IT infrastructure.</p>
-        
-        <div class="skills-grid">
-            
-            <!-- Programming Languages -->
-            <div class="skill-category reveal-elem">
-                <div class="category-header">
-                    <i class="fas fa-code"></i>
-                    <h3>Programming Languages</h3>
-                </div>
-                <div class="skills-container-detailed">
-                    <div class="skill-btn-detailed">JavaScript</div>
-                    <div class="skill-btn-detailed">TypeScript</div>
-                    <div class="skill-btn-detailed">C#</div>
-                    <div class="skill-btn-detailed">Java</div>
-                    <div class="skill-btn-detailed">PHP</div>
-                    <div class="skill-btn-detailed">Python</div>
-                    <div class="skill-btn-detailed">C</div>
-                    <div class="skill-btn-detailed">Dart</div>
-                </div>
-            </div>
-
-            <!-- Frameworks & Web -->
-            <div class="skill-category reveal-elem" style="transition-delay: 0.15s;">
-                <div class="category-header">
-                    <i class="fas fa-laptop-code"></i>
-                    <h3>Frameworks & Web</h3>
-                </div>
-                <div class="skills-container-detailed">
-                    <div class="skill-btn-detailed">ASP.NET Core</div>
-                    <div class="skill-btn-detailed">React</div>
-                    <div class="skill-btn-detailed">Tailwind CSS</div>
-                    <div class="skill-btn-detailed">Node.js</div>
-                    <div class="skill-btn-detailed">Bootstrap</div>
-                    <div class="skill-btn-detailed">Three.js</div>
-                    <div class="skill-btn-detailed">Electron.js</div>
-                    <div class="skill-btn-detailed">Hibernate (ORM)</div>
-                    <div class="skill-btn-detailed">ASP.NET Web Forms</div>
-                </div>
-            </div>
-
-            <!-- Databases & Storage -->
-            <div class="skill-category reveal-elem" style="transition-delay: 0.3s;">
-                <div class="category-header">
-                    <i class="fas fa-database"></i>
-                    <h3>Databases & Cloud Data</h3>
-                </div>
-                <div class="skills-container-detailed">
-                    <div class="skill-btn-detailed">SQL Server</div>
-                    <div class="skill-btn-detailed">MySQL</div>
-                    <div class="skill-btn-detailed">MongoDB</div>
-                    <div class="skill-btn-detailed">Firebase</div>
-                    <div class="skill-btn-detailed">Entity Framework</div>
-                    <div class="skill-btn-detailed">Data Migration</div>
-                </div>
-            </div>
-
-            <!-- IT & Infrastructure -->
-            <div class="skill-category reveal-elem" style="transition-delay: 0.45s;">
-                <div class="category-header">
-                    <i class="fas fa-network-wired"></i>
-                    <h3>IT & Infrastructure</h3>
-                </div>
-                <div class="skills-container-detailed">
-                    <div class="skill-btn-detailed">Network Configuration</div>
-                    <div class="skill-btn-detailed">Routers & Switches</div>
-                    <div class="skill-btn-detailed">Hardware Diagnostics</div>
-                    <div class="skill-btn-detailed">Workstation Setup</div>
-                    <div class="skill-btn-detailed">OS Deployments</div>
-                    <div class="skill-btn-detailed">Backup & Recovery</div>
-                </div>
-            </div>
-
-            <!-- Tools, DevOps & IDEs -->
-            <div class="skill-category reveal-elem" style="transition-delay: 0.6s;">
-                <div class="category-header">
-                    <i class="fab fa-aws"></i>
-                    <h3>DevOps, Cloud & Tools</h3>
-                </div>
-                <div class="skills-container-detailed">
-                    <div class="skill-btn-detailed">AWS</div>
-                    <div class="skill-btn-detailed">Google Cloud Console</div>
-                    <div class="skill-btn-detailed">Git / GitHub</div>
-                    <div class="skill-btn-detailed">CI/CD Pipelines</div>
-                    <div class="skill-btn-detailed">ClickUp</div>
-                    <div class="skill-btn-detailed">Visual Studio</div>
-                    <div class="skill-btn-detailed">VS Code</div>
-                    <div class="skill-btn-detailed">IntelliJ</div>
-                </div>
-            </div>
-            
-        </div>
-    </section>
-
-    <section id="gallery">
-        <h2 class="section-title reveal-elem">Competition Gallery</h2>
-        <p class="gallery-subtitle reveal-elem" style="transition-delay: 0.1s;">Moments and memories capturing my journey through hackathons, technical events, and team collaborations.</p>
-        
-        <div class="gallery-grid">
-            <div class="gallery-item reveal-elem" style="transition-delay: 0.2s;">
-                <img src="https://javainstitute.edu.lk/img/hackathon/bottom_banner_competition.webp" alt="Tech Event">
-                <div class="gallery-overlay">
-                    <span>Sona Hackathon</span>
-                </div>
-            </div>
-            <!-- <div class="gallery-item reveal-elem" style="transition-delay: 0.3s;">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team Discussion">
-                <div class="gallery-overlay">
-                    <span>Team Collaboration</span>
-                </div>
-            </div>
-            <div class="gallery-item reveal-elem" style="transition-delay: 0.4s;">
-                <img src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IOT Hackathon Setup">
-                <div class="gallery-overlay">
-                    <span>IOT Setup & Robotics</span>
-                </div>
-            </div> -->
-            <!-- <div class="gallery-item reveal-elem" style="transition-delay: 0.5s;">
-                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Award Ceremony">
-                <div class="gallery-overlay">
-                    <span>Awards & Recognition</span>
-                </div>
-            </div> -->
-            <!-- <div class="gallery-item reveal-elem" style="transition-delay: 0.6s;">
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pitching Ideas">
-                <div class="gallery-overlay">
-                    <span>Pitching Ideas</span>
-                </div>
-            </div> -->
-            <!-- <div class="gallery-item reveal-elem" style="transition-delay: 0.7s;">
-                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Community Gathering">
-                <div class="gallery-overlay">
-                    <span>Community Tech Gathering</span>
-                </div>
-            </div> -->
-            <!-- <div class="gallery-item reveal-elem" style="transition-delay: 0.8s;">
-                <img src="https://scontent.fcmb1-2.fna.fbcdn.net/v/t39.30808-6/576915594_838105175822993_511323951511892058_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=dd6889&_nc_eui2=AeEVvjMuif_eRjjNzSpy0_DKXWuKkwRKiZlda4qTBEqJmQjdk_OzpkTPfx7y19c48aXFP0yje2xF89xqbUd3OSF_&_nc_ohc=8wz7b6kFso8Q7kNvwFizdFB&_nc_oc=AdrwVQzqvBfN9bedKtxc7P00r_3TVogSZ3ZqqdsBfx4WSB3iay7uRJCd2P4kpbuErm8&_nc_zt=23&_nc_ht=scontent.fcmb1-2.fna&_nc_gid=fhH7aQsgFaXT8IrDQ8RWIw&_nc_ss=8&oh=00_AfxfytG2q2e5XKf2A4wCT33gSMrp2ILlX4y3gtxCxiLKfQ&oe=69C1AC03" alt="Recent Activity">
-                <div class="gallery-overlay">
-                    <span>Recent Activity</span>
-                </div>
-            </div> -->
-            <div class="gallery-item reveal-elem" style="transition-delay: 0.9s;">
-                <img src="./img/IMG-20231207-WA0011.jpg" alt="Industrial Visit - Royal Ceremic">
-                <div class="gallery-overlay">
-                    <span>Industrial Visit<br><small style="font-size: 14px; color: var(--text-gray); font-weight: 400;">Royal Ceremic (pvt).ltd</small></span>
-                </div>
-            </div>
-            <div class="gallery-item reveal-elem" style="transition-delay: 0.9s;">
-                <img src="./img/IMG-20231209-WA0069.jpg" alt="Industrial Visit - Royal Ceremic">
-                <div class="gallery-overlay">
-                    <span>Industrial Visit<br><small style="font-size: 14px; color: var(--text-gray); font-weight: 400;">Araliya Resort Sewanagala</small></span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <h2 class="section-title reveal-elem">Get In Touch</h2>
-        <div class="contact-wrapper">
-            
-            <div class="contact-info-box card reveal">
-                <h3>Let's Connect</h3>
-                <p>I am currently open for new opportunities, freelance projects, and exciting collaborations. Feel free to reach out!</p>
-                
-                <div class="contact-details">
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:sanithuruwanpathirana0@gmail.com" style="color: var(--text-gray); text-decoration: none;">sanithuruwanpathirana0@gmail.com</a>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <span>+94 74 302 7842</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Piliyandala, Sri Lanka</span>
-                    </div>
-                </div>
-
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/sanithu-ruwanpathirana-82840131a" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/Sanithu16684" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://wa.me/94743027842" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                </div>
-            </div>
-
-            <div class="contact-form-box card reveal">
-                <form action="https://formsubmit.co/sanithuruwanpathirana0@gmail.com" method="POST">
-                    
-                    <input type="hidden" name="_subject" value="New Message from Portfolio!">
-                    <input type="hidden" name="_captcha" value="false">
-
-                    <div class="input-group">
-                        <input type="text" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="input-group">
-                        <input type="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="input-group">
-                        <textarea name="message" placeholder="Your Message..." rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">
-                        Send Message <i class="fas fa-paper-plane" style="margin-left: 8px;"></i>
-                    </button>
-                </form>
-            </div>
-
-        </div>
-    </section>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <!-- Add GLTFLoader for 3D Avatars -->
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
-    <!-- Lenis Smooth Scrolling -->
-    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
