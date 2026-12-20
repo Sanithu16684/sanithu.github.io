@@ -242,7 +242,7 @@
             category: 'Full-Stack Application',
             filter: 'fullstack',
             award: null,
-            image: 'https://images.unsplash.com/photo-1556742049-0a67c5574f73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+            image: './img/smart_Pos.jpg',
             imageAlt: 'Smart Retail POS Full-Stack Application',
             excerpt: 'Modern web-based retail management solution engineered with React, Tailwind CSS, and a Node.js/Express REST API for rapid checkout, live inventory updates, and sales reporting.',
             overview: 'A full-stack web-based Point of Sale and retail management application designed to streamline checkout workflows, inventory synchronization, and sales visibility.',
